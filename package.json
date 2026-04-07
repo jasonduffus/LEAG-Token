@@ -25,7 +25,7 @@
     "bignumber.js": "^9.0.1",
     "chai": "^4.3.4",
     "chai-bignumber": "^3.0.0",
-    "ethereum-waffle": "^3.4.0",
+    "ethereum-waffle": "^4.0.10",
     "ethers": "^5.4.6",
     "hardhat": "^2.6.1"
   },
